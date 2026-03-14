@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maheswari Boppana | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+/* PARTICLES BACKGROUND */
+
+#particles-js{
+position:fixed;
+width:100%;
+height:100%;
+top:0;
+left:0;
+z-index:-1;
+}
+
+/* MAIN CONTENT WRAPPER */
+
+.content{
+position:relative;
+z-index:2;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 8%;
+background:rgba(0,0,0,0.7);
+backdrop-filter:blur(10px);
+position:fixed;
+width:100%;
+z-index:10;
+}
+
+nav h2{
+color:#00f7ff;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:55px;
+}
+
+.hero span{
+color:#00f7ff;
+}
+
+.typing{
+font-size:22px;
+margin-top:10px;
+color:#00f7ff;
+}
+
+/* SECTIONS */
+
+section{
+padding:100px 10%;
+max-width:1100px;
+margin:auto;
+}
+
+/* GRID */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+}
+
+/* CARDS */
+
+.card{
+background:rgba(0,0,0,0.65);
+padding:30px;
+border-radius:15px;
+border:1px solid rgba(255,255,255,0.1);
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 10px 40px rgba(0,255,255,0.3);
+}
+
+/* SKILL BARS */
+
+.skill-bar{
+background:#1e293b;
+height:10px;
+border-radius:10px;
+margin-top:5px;
+}
+
+.skill-progress{
+height:10px;
+background:#00f7ff;
+border-radius:10px;
+}
+
+/* CONTACT */
+
+.contact a{
+display:block;
+margin-top:8px;
+color:#00f7ff;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px;
+background:rgba(0,0,0,0.8);
+}
+
+/* SCROLL BUTTON */
+
+#topBtn{
+position:fixed;
+bottom:25px;
+right:25px;
+border:none;
+background:#00f7ff;
+padding:10px 14px;
+border-radius:50%;
+cursor:pointer;
+font-size:16px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="particles-js"></div>
+
+<div class="content">
+
+<nav>
+
+<h2>Maheswari</h2>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#achievements">Achievements</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<div class="hero">
+
+<h1>Hi I'm <span>Maheswari Boppana</span></h1>
+
+<div class="typing" id="typing"></div>
+
+<p>Computer Science Student | AI & ML Enthusiast</p>
+
+</div>
+
+<section id="about">
+
+<h2>Summary</h2>
+
+<div class="card">
+
+<p>
+Computer Science student passionate about building innovative technology solutions.
+Experienced in Artificial Intelligence and Machine Learning projects with strong
+programming and problem solving skills.
+</p>
+
+</div>
+
+</section>
+
+<section id="education">
+
+<h2>Education</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>B.Tech Computer Science</h3>
+<p>CMR College of Engineering & Technology</p>
+<p>2023 – 2027 | CGPA: 8.89</p>
+</div>
+
+<div class="card">
+<h3>MPC</h3>
+<p>Sri Chaitanya Junior College</p>
+<p>98.4%</p>
+</div>
+
+<div class="card">
+<h3>SSC</h3>
+<p>St Marks High School</p>
+<p>GPA: 9.9</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Online Proctoring System</h3>
+<p>Exam monitoring system using HTML CSS JavaScript Python and OpenCV with face recognition and eye tracking.</p>
+</div>
+
+<div class="card">
+<h3>Skin Cancer Detection</h3>
+<p>Deep learning project using TensorFlow EfficientNetB7 to detect skin cancer from dermoscopic images.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div class="card">
+
+<p>Python</p>
+<div class="skill-bar"><div class="skill-progress" style="width:90%"></div></div>
+
+<p>Java</p>
+<div class="skill-bar"><div class="skill-progress" style="width:80%"></div></div>
+
+<p>C/C++</p>
+<div class="skill-bar"><div class="skill-progress" style="width:75%"></div></div>
+
+<p>JavaScript</p>
+<div class="skill-bar"><div class="skill-progress" style="width:70%"></div></div>
+
+<p>Machine Learning</p>
+<div class="skill-bar"><div class="skill-progress" style="width:85%"></div></div>
+
+</div>
+
+</section>
+
+<section id="achievements">
+
+<h2>Achievements</h2>
+
+<div class="card">
+
+<ul>
+
+<li>Winner of 24 hour National Hackathon at Vaagdevi Engineering College</li>
+<li>Selected for state level Visvik Bharat championship</li>
+<li>PPT presentation prize winner</li>
+<li>Poster competition prize winner on Constitution Day</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<div class="card contact">
+
+<p>📞 9515071636</p>
+<p>📧 maheswariboppana2@gmail.com</p>
+
+<a href="https://github.com/Maheswari755">GitHub</a> <a href="https://www.linkedin.com/in/maheswari-boppana-3838392a6">LinkedIn</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Maheswari Boppana Portfolio</p>
+
+</footer>
+
+<button id="topBtn" onclick="scrollTopPage()">↑</button>
+
+</div>
+
+<script>
+
+/* typing animation */
+
+const text="AI Developer | Machine Learning Enthusiast | Problem Solver";
+let i=0;
+
+function typing(){
+if(i<text.length){
+document.getElementById("typing").innerHTML+=text.charAt(i);
+i++;
+setTimeout(typing,70);
+}
+}
+
+typing();
+
+/* particles */
+
+particlesJS("particles-js",{
+particles:{
+number:{value:70},
+size:{value:3},
+color:{value:"#00f7ff"},
+line_linked:{enable:true}
+}
+});
+
+/* scroll top */
+
+function scrollTopPage(){
+window.scrollTo({top:0,behavior:"smooth"});
+}
+
+</script>
+
+</body>
+</html>
